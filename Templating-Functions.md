@@ -35,4 +35,4 @@ Gives the following templated HTML
   </body>
 </html>
 ```
-* `$def(name: string)` Defines a custom templating function
+* `$def(name: string)` [Defines a custom templating function](https://github.com/J-Cake/jstempl/wiki/Custom-Templating-Functions)
