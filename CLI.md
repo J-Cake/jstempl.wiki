@@ -8,7 +8,9 @@ Below is an exhaustive list of command line flags and their function.
   - Can be used multiple times
 * `--root <dir> [as <alias>]`/`-I <dir> [as <alias>]` - Add directory to serve files from. 
   - Can be called multiple times for multiple roots.
-  - When using aliases, causes contents in the directory to be served from a path of `alias` in the URL. See [Include Aliases]()
+  - When using aliases, causes contents in the directory to be served from a path of `alias` in the URL. See [Include Aliases](https://github.com/J-Cake/jstempl/wiki/CLI#include-aliases)
+* `--no-parse-body` - On incoming bodies, such as form responses or `POST` requests, the body will always be left as plain text, for custom parsing to be done
+* `--markdown <template>` - Specifies templates to use to render markdown files. If omitted, markdown files are served without compilation. 
 
 ## Include Aliases
 
